@@ -1,7 +1,7 @@
 ## Prerequisites
 1. Install [MySQL](https://dev.mysql.com/doc/refman/8.0/en/installing.html) or use homebrew `brew install mysql`
 1. Windows 10 Professional, Enterprise, or Server 2016 with a CPU supporting virtualization features OR Mac OSX 10.11+
-1. When running in Windows, you'll need to run an Administrator command prompt or powershell prompt for the docker commands. You can do this by right-clicking the Windows icon in the taskbar, then selecting 'Command Prompt (Admin)' or `Windows Powershell (Admin)'.
+1. When running in Windows, you'll need to run an Administrator command prompt or powershell prompt for the docker commands. You can do this by right-clicking the Windows icon in the taskbar, then selecting 'Command Prompt (Admin)' or 'Windows Powershell (Admin)'.
 
 ## Setting up a local MySQL test environment
 1. Sign up for Docker (making note of your credentials) and download [Docker](https://www.docker.com/products/docker-desktop) for Desktop
